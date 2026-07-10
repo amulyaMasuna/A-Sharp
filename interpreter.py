@@ -20,10 +20,6 @@ a_grammer = """
 
   MUL_OP: "*" | "/" | "%" 
 
-  LOG_OP: "and" | "or"
-
-  ?bool_expr: arith_expr COMP_OP arith_expr 
-
   ?arith_expr: factor (ADD_OP factor)*
 
   ?factor: term (MUL_OP term)*
