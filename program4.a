@@ -1,0 +1,10 @@
+say "Factorial calculator: (factorial of 5)"
+fact is 1
+count is 2
+n is 5
+asLongAs count < or = n {
+  fact is fact * count
+  count is count + 1
+}
+
+say fact

@@ -1,0 +1,23 @@
+say "Prime number checker: (n = 9)"
+n is 1
+count is 2
+isPrime is 1
+
+if n equals 1 {
+  say "Neither prime nor even"
+  isPrime is 0
+}
+
+asLongAs count * count < or = n {
+  if(n % count equals 0) {
+    say "Not a prime number"
+    isPrime is 0
+    count is n
+  } else {
+    count is count + 1
+  }
+}
+
+if isPrime equals 1 {
+  say "Prime Number"
+}

@@ -1,0 +1,7 @@
+say "Even or Odd classifier: (n = 6)"
+x is 6
+if x % 2 equals 0 {
+  say "Even"
+} else {
+  say "Odd"
+}
