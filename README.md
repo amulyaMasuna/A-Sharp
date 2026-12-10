@@ -6,12 +6,16 @@ A small interpreted programming language with an interpreter written in Python. 
 
 ### Syntax at a glance
 
-| Concept        | Typical language       | In A                  |
-| -------------- | ---------------------- | --------------------- |
-| Assignment     | `x = 5`                | `x is 5`              |
-| Print          | `print("hello")`       | `say "hello"`         |
-| While loop     | `while (x < 10)`       | `asLongAs (x < 10)`   |
-| If statement   | `if (x > 5)`           | `if (x > 5)` (same)   |
+| Concept          | Typical language       | In A#                 |
+| ---------------- | ---------------------- | --------------------- |
+| Assignment       | `x = 5`                | `x is 5`              |
+| Print            | `print("hello")`       | `say "hello"`         |
+| While loop       | `while (x < 10)`       | `asLongAs (x < 10)`   |
+| If statement     | `if (x > 5)`           | `if (x > 5)` (same)   |
+| Equal to         | `x == 5`               | `x equals 5`          |
+| Not equal to     | `x != 5`               | `x notEquals 5`       |
+| Less or equal    | `x <= 5`               | `x < or = 5`          |
+| Greater or equal | `x >= 5`               | `x > or = 5`          |
 
 A also supports all arithmetic operators (`+`, `-`, `*`, `/`, `%`) and all relational operators (`==`, `!=`, `<`, `>`, `<=`, `>=`).
 
@@ -19,7 +23,7 @@ A also supports all arithmetic operators (`+`, `-`, `*`, `/`, `%`) and all relat
 
 ```
 x is 1
-asLongAs (x <= 5) {
+asLongAs (x < or = 5) {
     if (x > 3) {
         say "big"
     }
