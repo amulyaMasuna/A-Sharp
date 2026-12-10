@@ -1,0 +1,10 @@
+a is 0
+b is 1
+i is 0
+asLongAs(i < 10) {
+  say a
+  c is a + b
+  a is b
+  b is c
+  i is i + 1
+}

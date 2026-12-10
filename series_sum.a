@@ -1,0 +1,8 @@
+say "Sum of first 10 natural numbers: "
+i is 1
+sum is 0
+asLongAs(i < 11) {
+  sum is sum + i
+  i is i + 1
+}
+say sum

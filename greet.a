@@ -1,0 +1,6 @@
+i is 0
+asLongAs i < 5 {
+  say "Hi, A#"
+  i is i + 1
+}
+

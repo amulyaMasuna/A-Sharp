@@ -1,0 +1,8 @@
+say "Factorial of 5: "
+n is 5
+fact is 1
+asLongAs(n > 1) {
+  fact is fact * n
+  n is n - 1
+}
+say fact

@@ -1,0 +1,13 @@
+n is 8
+i is 2
+asLongAs(i * i < n) {
+  if(n % i equals 0) {
+    say "Not prime"
+    i is n
+  }
+  i is i + 1
+}
+
+if(i < n) {
+  say "Prime"
+}

@@ -1,0 +1,6 @@
+n is 16
+if(n % 2 equals 1) {
+  say "Odd"
+} else {
+  say "Even"
+}
