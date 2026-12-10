@@ -42,7 +42,7 @@ say "done"
 
 **Requirements:** Python 3.8 or newer and `pip`.
 
-**1. Install the dependency**
+**Install the dependency**
 
 Windows:
 ```
@@ -58,7 +58,7 @@ pip3 install lark
 
 Use this option if you only want to run your own `.a` programs.
 
-**2. Download the interpreter**
+**Download the interpreter**
 
 Windows (PowerShell):
 ```
@@ -74,7 +74,7 @@ curl -O https://raw.githubusercontent.com/amulyaMasuna/A-Sharp/main/interpreter.
 
 Use this option to get the interpreter along with the sample programs.
 
-**1. Clone the repository**
+**Clone the repository**
 
 The Git commands are the same on every operating system. On Windows, run them in Git Bash.
 
@@ -83,7 +83,7 @@ git clone https://github.com/amulyaMasuna/A-Sharp.git
 cd A-Sharp
 ```
 
-**3. Run a program**
+### Run a program
 
 Create a file named `hello.a` containing:
 
